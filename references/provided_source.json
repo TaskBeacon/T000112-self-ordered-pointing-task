@@ -1,0 +1,25 @@
+{
+  "id": "PM1982",
+  "title": "Deficits on subject-ordered tasks after frontal- and temporal-lobe lesions in man",
+  "authors": [],
+  "year": 1982,
+  "journal": "Neuropsychologia",
+  "doi_or_url": "https://pubmed.ncbi.nlm.nih.gov/7121793/",
+  "citation_count": 0,
+  "is_high_impact": false,
+  "open_access": false,
+  "used_for": [
+    "primary_protocol_source",
+    "task_workflow",
+    "stimulus_specification",
+    "timing_parameters"
+  ],
+  "parameter_bindings": {},
+  "notes": "Primary source supplied by user; original full text not retrieved; no citation-count or OA assertion.",
+  "source_kind": "url+methods_text",
+  "source_locator": "https://pubmed.ncbi.nlm.nih.gov/7121793/",
+  "attachments": {
+    "paper_pdf": null,
+    "methods_path": "references/provided_methods.md"
+  }
+}

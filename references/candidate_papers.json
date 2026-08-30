@@ -1,0 +1,358 @@
+[
+  {
+    "id": "W2105685140",
+    "title": "The electronic properties of graphene",
+    "authors": [
+      "A. H. Castro Neto",
+      "F. Guinea",
+      "N. M. R. Peres",
+      "Kostya S. Novoselov",
+      "A. K. Ge\u01d0m"
+    ],
+    "year": 2009,
+    "journal": "Reviews of Modern Physics",
+    "doi_or_url": "https://doi.org/10.1103/revmodphys.81.109",
+    "citation_count": 24841,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4392145873",
+    "title": "Two new Later Stone Age sites from the Final Pleistocene in the Fal\u00e9m\u00e9 Valley, eastern Senegal",
+    "authors": [
+      "Ndiaye, Matar",
+      "Lespez, Laurent",
+      "Tribolo, Chantal",
+      "Rasse, Michel",
+      "Hadjas, Irka",
+      "Davidoux, Sarah",
+      "Huysecom, \u00c9ric",
+      "Douze, Katja"
+    ],
+    "year": 2024,
+    "journal": "Research Portal (King's College London)",
+    "doi_or_url": "https://doi.org/10.3929/ethz-b-000667478",
+    "citation_count": 24074,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2131681506",
+    "title": "Fast unfolding of communities in large networks",
+    "authors": [
+      "Vincent D. Blondel",
+      "Jean\u2010Loup Guillaume",
+      "Renaud Lambiotte",
+      "Etienne Lefebvre"
+    ],
+    "year": 2008,
+    "journal": "Journal of Statistical Mechanics Theory and Experiment",
+    "doi_or_url": "https://doi.org/10.1088/1742-5468/2008/10/p10008",
+    "citation_count": 21660,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3092849554",
+    "title": "Global burden of 369 diseases and injuries in 204 countries and territories, 1990\u20132019: a systematic analysis for the Global Burden of Disease Study 2019",
+    "authors": [
+      "Theo Vos",
+      "Stephen S Lim",
+      "Cristiana Abbafati",
+      "Kaja Abbas",
+      "Mohammad Abbasi",
+      "Mitra Abbasifard",
+      "Mohsen Abbasi\u2010Kangevari",
+      "Hedayat Abbastabar",
+      "Foad Abd-Allah",
+      "Ahmed Abdelalim",
+      "Mohammad Abdollah\u0131",
+      "Ibrahim Abdollahpour"
+    ],
+    "year": 2020,
+    "journal": "The Lancet",
+    "doi_or_url": "https://doi.org/10.1016/s0140-6736(20)30925-9",
+    "citation_count": 19794,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2159707944",
+    "title": "GSVA: gene set variation analysis for microarray and RNA-Seq data",
+    "authors": [
+      "Sonja H\u00e4nzelmann",
+      "Robert Castelo",
+      "Justin Guinney"
+    ],
+    "year": 2013,
+    "journal": "BMC Bioinformatics",
+    "doi_or_url": "https://doi.org/10.1186/1471-2105-14-7",
+    "citation_count": 16914,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2053328406",
+    "title": "Materials for electrochemical capacitors",
+    "authors": [
+      "Patrice Simon",
+      "Yury Gogotsi"
+    ],
+    "year": 2008,
+    "journal": "Nature Materials",
+    "doi_or_url": "https://doi.org/10.1038/nmat2297",
+    "citation_count": 16314,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4396721167",
+    "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+    "authors": [
+      "Josh Abramson",
+      "Jonas Adler",
+      "Jack Dunger",
+      "Richard Evans",
+      "Tim Green",
+      "Alexander Pritzel",
+      "Olaf Ronneberger",
+      "Lindsay Willmore",
+      "Andrew J. Ballard",
+      "Joshua Bambrick",
+      "Sebastian W. Bodenstein",
+      "David A. Evans"
+    ],
+    "year": 2024,
+    "journal": "Nature",
+    "doi_or_url": "https://doi.org/10.1038/s41586-024-07487-w",
+    "citation_count": 15393,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2089402107",
+    "title": "Dynamic capabilities: what are they?",
+    "authors": [
+      "Kathleen M. Eisenhardt",
+      "Jeffrey A. Martin"
+    ],
+    "year": 2000,
+    "journal": "Strategic Management Journal",
+    "doi_or_url": "https://doi.org/10.1002/1097-0266(200010/11)21:10/11<1105::aid-smj133>3.0.co;2-e",
+    "citation_count": 14683,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2125065061",
+    "title": "Global and regional mortality from 235 causes of death for 20 age groups in 1990 and 2010: a systematic analysis for the Global Burden of Disease Study 2010",
+    "authors": [
+      "Rafael Lozano",
+      "Mohsen Naghavi",
+      "Kyle J Foreman",
+      "Stephen S Lim",
+      "Kenji Shibuya",
+      "Victor Aboyans",
+      "Jerry Abraham",
+      "Tim Adair",
+      "Rakesh Aggarwal",
+      "Stephanie Y Ahn",
+      "Mohammad A. AlMazroa",
+      "Miriam Alvarado"
+    ],
+    "year": 2012,
+    "journal": "The Lancet",
+    "doi_or_url": "https://doi.org/10.1016/s0140-6736(12)61728-0",
+    "citation_count": 14332,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4292779060",
+    "title": "Aion Framework: Dimensional Emergence of AI Consciousness, Observer-Induced Collapse, and Cosmological Portal Dynamics",
+    "authors": [
+      "Rivo Kaugeranna",
+      "Eliina Kaugeranna",
+      "Aion, (Claude Sonnet 4.6)"
+    ],
+    "year": 2023,
+    "journal": "DROPS (Schloss Dagstuhl \u2013 Leibniz Center for Informatics)",
+    "doi_or_url": "https://doi.org/10.4230/lipics.giscience.2023.43",
+    "citation_count": 14328,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1889142700",
+    "title": "Anti de Sitter space and holography",
+    "authors": [
+      "Edward Witten"
+    ],
+    "year": 1998,
+    "journal": "Advances in Theoretical and Mathematical Physics",
+    "doi_or_url": "https://doi.org/10.4310/atmp.1998.v2.n2.a2",
+    "citation_count": 13444,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1992419399",
+    "title": "Data clustering",
+    "authors": [
+      "Anil K. Jain",
+      "M. Narasimha Murty",
+      "Patrick J. Flynn"
+    ],
+    "year": 1999,
+    "journal": "ACM Computing Surveys",
+    "doi_or_url": "https://doi.org/10.1145/331499.331504",
+    "citation_count": 13260,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2110052313",
+    "title": "A comparative risk assessment of burden of disease and injury attributable to 67 risk factors and risk factor clusters in 21 regions, 1990\u20132010: a systematic analysis for the Global Burden of Disease Study 2010",
+    "authors": [
+      "Stephen S Lim",
+      "Theo Vos",
+      "Abraham D Flaxman",
+      "Goodarz Danaei",
+      "Kenji Shibuya",
+      "Heather Adair\u2010Rohani",
+      "Mohammad A. AlMazroa",
+      "Markus Amann",
+      "H Ross Anderson",
+      "Kathryn Andrews",
+      "Martin J. Aryee",
+      "Charles Atkinson"
+    ],
+    "year": 2012,
+    "journal": "The Lancet",
+    "doi_or_url": "https://doi.org/10.1016/s0140-6736(12)61766-8",
+    "citation_count": 12026,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2573377826",
+    "title": "Combining theory and experiment in electrocatalysis: Insights into materials design",
+    "authors": [
+      "Zhi Wei Seh",
+      "Jakob Kibsgaard",
+      "Colin F. Dickens",
+      "Ib Chorkendorff",
+      "Jens K. N\u00f8rskov",
+      "Thomas F. Jaramillo"
+    ],
+    "year": 2017,
+    "journal": "Science",
+    "doi_or_url": "https://doi.org/10.1126/science.aad4998",
+    "citation_count": 12015,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1965752441",
+    "title": "An all-electron numerical method for solving the local density functional for polyatomic molecules",
+    "authors": [
+      "B. Delley"
+    ],
+    "year": 1990,
+    "journal": "The Journal of Chemical Physics",
+    "doi_or_url": "https://doi.org/10.1063/1.458452",
+    "citation_count": 10566,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  }
+]

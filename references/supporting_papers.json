@@ -1,0 +1,46 @@
+[
+  {
+    "id": "G2005",
+    "title": "ADHD subtypes: do they differ in their executive functioning profile?",
+    "authors": [
+      "H. M. Geurts",
+      "S. Verté",
+      "J. Oosterlaan",
+      "H. Roeyers",
+      "J. A. Sergeant"
+    ],
+    "year": 2005,
+    "journal": "Archives of Clinical Neuropsychology",
+    "doi_or_url": "https://doi.org/10.1016/j.acn.2004.11.001",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "set_sizes",
+      "repetitions",
+      "abstract_designs"
+    ],
+    "notes": "Author repository indexed full-text section 2.5.4, p464 verified 2026-08-31. Citation count unknown; zero is not an observed count. PDF direct fetch 403. https://research.vu.nl/files/2068981/Geurts%20Archives%20of%20Clinical%20Neuropsychology%2020%284%29%202005%20u.pdf"
+  },
+  {
+    "id": "DB1993",
+    "title": "Working memory and the self-ordered pointing task: Further evidence of early prefrontal decline in normal aging",
+    "authors": [
+      "Sylvie Daigneault",
+      "Claude M. J. Braun"
+    ],
+    "year": 1993,
+    "journal": "Journal of Clinical and Experimental Neuropsychology",
+    "doi_or_url": "https://doi.org/10.1080/01688639308402605",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": false,
+    "used_for": [
+      "no_error_feedback",
+      "free_order",
+      "self_paced",
+      "response_scoring"
+    ],
+    "notes": "Author-posted ResearchGate indexed Method/Procedure text inspected 2026-08-31. No full PDF downloaded; formal OA status and citation count unverified. https://www.researchgate.net/publication/15079377_Working_memory_and_the_Self-Ordered_Pointing_Task_further_evidence_of_early_prefrontal_decline_in_normal_aging"
+  }
+]

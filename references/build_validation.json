@@ -1,0 +1,71 @@
+{
+  "status": "pass",
+  "report": "outputs/qa/gate_report.json",
+  "gates": [
+    {
+      "name": "standard",
+      "returncode": 0,
+      "command": [
+        "D:\\Python310\\python.exe",
+        "E:\\Taskbeacon\\skills\\task-build\\scripts\\check_task_standard.py",
+        "--task-path",
+        "E:\\Taskbeacon\\T000112-self-ordered-pointing-task"
+      ]
+    },
+    {
+      "name": "qa",
+      "returncode": 0,
+      "command": [
+        "psyflow-qa",
+        "E:\\Taskbeacon\\T000112-self-ordered-pointing-task",
+        "--config",
+        "config/config_qa.yaml",
+        "--no-maturity-update"
+      ]
+    },
+    {
+      "name": "scripted_sim",
+      "returncode": 0,
+      "command": [
+        "D:\\Python310\\python.exe",
+        "main.py",
+        "sim",
+        "--config",
+        "config/config_scripted_sim.yaml"
+      ]
+    },
+    {
+      "name": "sampler_sim",
+      "returncode": 0,
+      "command": [
+        "D:\\Python310\\python.exe",
+        "main.py",
+        "sim",
+        "--config",
+        "config/config_sampler_sim.yaml"
+      ]
+    },
+    {
+      "name": "validate",
+      "returncode": 0,
+      "command": [
+        "taps-validate",
+        "E:\\Taskbeacon\\T000112-self-ordered-pointing-task",
+        "--contracts-version",
+        "v0.2.0",
+        "--contracts-root",
+        "E:\\Taskbeacon\\taps\\contracts"
+      ]
+    }
+  ],
+  "protocol_tests": 3,
+  "visual_review": [
+    "outputs/qa/instruction.png",
+    "outputs/qa/grid12.png"
+  ],
+  "repairs": [
+    "PagePlan hashability",
+    "qa_trace.csv filename",
+    "main and CHANGELOG contract"
+  ]
+}

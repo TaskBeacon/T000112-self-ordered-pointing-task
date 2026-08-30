@@ -1,0 +1,268 @@
+subinfo_fields:
+- name: subject_id
+  type: int
+  constraints:
+    min: 101
+    max: 999
+    digits: 3
+subinfo_mapping:
+  subject_id: 被试编号（3位数字）
+  Participant Information: 被试信息
+  registration_failed: 登记失败
+  registration_successful: 登记成功
+  invalid_input: '{field} 输入无效'
+window:
+  size:
+  - 1280
+  - 800
+  units: pix
+  screen: 0
+  bg_color: white
+  fullscreen: false
+  monitor_width_cm: 35.5
+  monitor_distance_cm: 60
+task:
+  task_name: Self-Ordered Pointing Task
+  save_path: ./outputs/human
+  language: Chinese
+  voice_enabled: false
+  voice_name: zh-CN-YunyangNeural
+  total_blocks: 4
+  total_trials: 36
+  conditions:
+  - size_6
+  - size_8
+  - size_10
+  - size_12
+  condition_weights: null
+  set_sizes:
+  - 6
+  - 8
+  - 10
+  - 12
+  repetitions: 1
+  key_list:
+  - space
+  continue_key: space
+  seed_mode: same_across_sub
+  overall_seed: 112031
+  response_mode: pointer
+  hide_cursor: false
+  delta: 0.0
+  grid_columns: 4
+  grid_dx: 220
+  grid_dy: 190
+  item_size: 120
+timing:
+  response_deadline: 86400.0
+  page_gap: 0.25
+stimuli:
+  instruction:
+    type: text
+    font: SimHei
+    text: '自我排序指认
+
+
+      每组会反复出现相同的一组图形，位置每次都会重新排列。
+
+      每次请点击一个本组中还没有选过的图形，选择顺序由你决定。
+
+      请记住图形本身，不要只记位置。即使认为选错了，也请继续。
+
+      任务不会提示对错，不需要抢快，请尽量避免重复。
+
+
+      每组结束后会出现新组提示。新组开始时，之前的选择不再计算。
+
+
+      按空格键继续。'
+    color: black
+    height: 28
+    wrapWidth: 1000
+    pos:
+    - 0
+    - 0
+  set_start:
+    type: text
+    font: SimHei
+    text: '第 {set_number} 组，共 {total_sets} 组
+
+
+      本组有 {set_size} 个图形，需要选择 {set_size} 次。
+
+      从现在起重新记忆；每个图形尽量只选一次。
+
+
+      准备好后按空格键开始。'
+    color: black
+    height: 28
+    wrapWidth: 1000
+    pos:
+    - 0
+    - 0
+  good_bye:
+    type: text
+    font: SimHei
+    text: '任务完成，谢谢参与。
+
+
+      按空格键结束并保存结果。'
+    color: black
+    height: 28
+    wrapWidth: 1000
+    pos:
+    - 0
+    - 0
+  blank:
+    type: text
+    font: SimHei
+    text: ''
+    color: black
+    height: 1
+    wrapWidth: 1000
+    pos:
+    - 0
+    - 0
+  item_01:
+    type: image
+    image: assets/item_01.png
+    size:
+    - 120
+    - 120
+    pos:
+    - 0
+    - 0
+  item_02:
+    type: image
+    image: assets/item_02.png
+    size:
+    - 120
+    - 120
+    pos:
+    - 0
+    - 0
+  item_03:
+    type: image
+    image: assets/item_03.png
+    size:
+    - 120
+    - 120
+    pos:
+    - 0
+    - 0
+  item_04:
+    type: image
+    image: assets/item_04.png
+    size:
+    - 120
+    - 120
+    pos:
+    - 0
+    - 0
+  item_05:
+    type: image
+    image: assets/item_05.png
+    size:
+    - 120
+    - 120
+    pos:
+    - 0
+    - 0
+  item_06:
+    type: image
+    image: assets/item_06.png
+    size:
+    - 120
+    - 120
+    pos:
+    - 0
+    - 0
+  item_07:
+    type: image
+    image: assets/item_07.png
+    size:
+    - 120
+    - 120
+    pos:
+    - 0
+    - 0
+  item_08:
+    type: image
+    image: assets/item_08.png
+    size:
+    - 120
+    - 120
+    pos:
+    - 0
+    - 0
+  item_09:
+    type: image
+    image: assets/item_09.png
+    size:
+    - 120
+    - 120
+    pos:
+    - 0
+    - 0
+  item_10:
+    type: image
+    image: assets/item_10.png
+    size:
+    - 120
+    - 120
+    pos:
+    - 0
+    - 0
+  item_11:
+    type: image
+    image: assets/item_11.png
+    size:
+    - 120
+    - 120
+    pos:
+    - 0
+    - 0
+  item_12:
+    type: image
+    image: assets/item_12.png
+    size:
+    - 120
+    - 120
+    pos:
+    - 0
+    - 0
+triggers:
+  map:
+    experiment_start: 1
+    instruction_onset: 2
+    block_start: 10
+    choice_onset: 20
+    item_select: 30
+    choice_complete: 31
+    choice_timeout: 32
+    page_gap: 40
+    block_end: 90
+    experiment_end: 99
+  driver:
+    type: mock
+  policy:
+    strict: false
+  timing:
+    post_delay_s: 0.001
+sim:
+  output_dir: outputs/sim_scripted
+  seed: 112031
+  participant_id: sim112
+  session_id: sopt_scripted_synthetic
+  log_path: outputs/sim_scripted/sim_events.jsonl
+  policy: strict
+  default_rt_s: 0.04
+  clamp_rt: true
+  enable_scaling: true
+  timing_scale: 0.1
+  min_frames: 2
+  responder:
+    type: scripted
+    kwargs:
+      key: item_01
+      rt_s: 0.04
