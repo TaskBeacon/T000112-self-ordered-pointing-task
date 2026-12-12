@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Unreleased · 2026-12-13
+
+Reject mismatched modes and counts before registration. Include participant and session provenance in every CSV row and summary. Expand QA columns and profile regression checks.
+
 ## [0.1.0] - 2026-08-31
 
 ### Added

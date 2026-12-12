@@ -7,7 +7,7 @@
 | URL / Repository | https://github.com/TaskBeacon/T000112-self-ordered-pointing-task |
 | Short Description | Monitor self-chosen item history while positions are shuffled |
 | Created By | TaskBeacon |
-| Date Updated | 2026-08-31 |
+| Date Updated | 2026-12-13 |
 | PsyFlow Version | Local shared PsyFlow runtime; see validation logs |
 | PsychoPy Version | Local installed version; see validation logs |
 | Modality | Behavioral pointer responses |
@@ -31,7 +31,7 @@ The generated diagram illustrates the stimulus family and array counts; authorit
 | Instruction | Explain free order, same-item memory, no error feedback and memory reset; SPACE continues |
 | Set start | Display set number and N; SPACE starts a new empty choice history |
 | Series | Exactly N pages; sizes ascend 6 → 8 → 10 → 12, each repeated three times |
-| Completion | Neutral thank-you screen; SPACE saves/exits; no diagnostic feedback |
+| Completion | Neutral thank-you screen; results saved before SPACE exits; no diagnostic feedback |
 
 ### Trial-Level Flow
 
@@ -60,6 +60,8 @@ The generated diagram illustrates the stimulus family and array counts; authorit
 ## 3. Configuration Summary
 
 Settings are from `config/config.yaml`; QA and both synthetic simulation profiles use one complete series at every set size (36 choices) and framework time scaling.
+
+Use `run_mode=human` and `synthetic_fixture=false` for formal sessions. Keep `subject_id` with each row. `set_index` and `chosen_slot` start at zero. `choice_index` and `first_error_position` start at one. A timeout leaves the slot and item empty and contributes to omissions. The immediately preceding **valid choice** defines `immediate_repeat`, so A / timeout / A is a repeat on page 3.
 
 ### a. Subject Info
 
@@ -111,6 +113,6 @@ The primary outcome was repeated selection of any earlier chosen identity in the
 
 The procedure draws on Petrides and Milner (1982), with retrieved supporting methods from Geurts et al. (2005, section 2.5.4) and Daigneault and Braun (1993, Method/Procedure). The 1982 full text was not retrieved; supporting text was inspected via indexed author/repository sources. Original program-generated silhouettes, mouse input, nested figure pools across sizes, Chinese translation, display geometry, interpage interval and safety ceiling are explicit adaptations. Figure distinguishability/verbalizability, translation comprehension and behavioral validity require participant piloting. No published norms, diagnostic thresholds, psychometric equivalence or calibrated hardware precision are claimed. See references/task_logic_audit.md and mapping files for evidence boundaries.
 
-Run with `python main.py human`, `python main.py qa`, or `python main.py sim --config config/config_sampler_sim.yaml`. Dependencies: shared PsyFlow, PsychoPy, pandas and PyYAML. Use `python -m unittest discover -s tests` for deterministic protocol edge cases. Standard gates are recorded in `outputs/qa/gate_report.json`. Outputs are ignored by Git; only explicitly reviewed synthetic validation artifacts may be published.
+Run with `python main.py human`, `python main.py qa`, or `python main.py sim --config config/config_sampler_sim.yaml`. Dependencies: shared PsyFlow, PsychoPy, pandas and PyYAML. The scripted `python main.py sim` chooses item_01 throughout and yields 32 repeats across four sets. Test with `python -m pytest -q tests`. The native profiles are human, qa and sim. Both synthetic modes set `synthetic_fixture=true` in CSV and summary JSON. Standard gates are recorded in `outputs/qa/gate_report.json`. Outputs are ignored by Git; only explicitly reviewed synthetic validation artifacts may be published.
 
 Sources: [Petrides & Milner 1982](https://doi.org/10.1016/0028-3932(82)90100-2), [Geurts et al. 2005](https://doi.org/10.1016/j.acn.2004.11.001), [Daigneault & Braun 1993](https://doi.org/10.1080/01688639308402605).

@@ -8,6 +8,7 @@ from psyflow import (BlockUnit, StimBank, StimUnit, SubInfo, TaskSettings,
     context_from_config, initialize_exp, initialize_triggers, load_config,
     parse_task_run_options, runtime_context)
 from src import run_trial, build_pages, SetMemory, summarize
+from src.utils import validate_protocol
 
 MODES = ('human','qa','sim')
 DEFAULT_CONFIG_BY_MODE = {'human':'config/config.yaml','qa':'config/config_qa.yaml',
@@ -17,11 +18,16 @@ DEFAULT_CONFIG_BY_MODE = {'human':'config/config.yaml','qa':'config/config_qa.ya
 def run(options):
     task_root = Path(__file__).resolve().parent
     cfg = load_config(str(options.config_path))
+    validate_protocol(cfg['raw'], options.mode)
     ctx = context_from_config(task_dir=task_root,config=cfg,mode=options.mode) if options.mode in ('qa','sim') else None
     with runtime_context(ctx) if ctx else nullcontext():
         subject = {'subject_id':'qa112' if options.mode=='qa' else 'sim112'} if ctx else SubInfo(cfg['subform_config']).collect()
         settings = TaskSettings.from_dict(cfg['task_config'])
         settings.add_subinfo(subject)
+        metadata = dict(subject_id=str(subject['subject_id']), run_mode=options.mode,
+                        synthetic_fixture=options.mode != 'human')
+        settings.run_mode = options.mode
+        settings.synthetic_fixture = metadata['synthetic_fixture']
         if ctx:
             output = ctx.output_dir
             output.mkdir(parents=True,exist_ok=True)
@@ -54,10 +60,12 @@ def run(options):
                 block.to_dict(rows)
                 trigger_runtime.send(settings.triggers.get('block_end'))
                 set_index += 1
+        for row in rows:
+            row.update(metadata)
         path = Path(settings.res_file)
         path.parent.mkdir(parents=True,exist_ok=True)
         pd.DataFrame(rows).to_csv(path,index=False)
-        path.with_name(path.stem+'_summary.json').write_text(json.dumps(summarize(rows),ensure_ascii=False,indent=2),encoding='utf-8')
+        path.with_name(path.stem+'_summary.json').write_text(json.dumps({**metadata, **summarize(rows)},ensure_ascii=False,indent=2),encoding='utf-8')
         StimUnit('good_bye',win,kb,runtime=trigger_runtime).add_stim(stim_bank.get('good_bye')).wait_and_continue(keys=[settings.continue_key])
         trigger_runtime.send(settings.triggers.get('experiment_end'))
         trigger_runtime.close()

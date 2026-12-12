@@ -258,7 +258,15 @@ qa:
   max_wait_s: 180
   acceptance_criteria:
     required_columns:
+    - subject_id
+    - run_mode
+    - synthetic_fixture
     - trial_id
+    - chosen_slot
+    - choice_rt
+    - history_before
+    - immediate_repeat
+    - first_error_position
     - condition
     - set_size
     - choice_index

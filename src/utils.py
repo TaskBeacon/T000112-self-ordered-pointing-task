@@ -2,6 +2,19 @@
 from dataclasses import dataclass, field
 
 
+def validate_protocol(raw, mode):
+    """Reject a shortened synthetic configuration before collecting participant data."""
+    task = raw['task']
+    profile = 'qa' if 'qa' in raw else 'sim' if 'sim' in raw else 'human'
+    repeats = 3 if mode == 'human' else 1
+    if (profile != mode or ('sim' in raw and 'qa' in raw)
+            or task['set_sizes'] != [6, 8, 10, 12]
+            or task['conditions'] != [f'size_{n}' for n in task['set_sizes']]
+            or task['repetitions'] != repeats or task['total_blocks'] != 4 * repeats
+            or task['total_trials'] != 36 * repeats):
+        raise ValueError(f'Invalid SOPT protocol for {mode}')
+
+
 @dataclass(frozen=True)
 class PagePlan:
     condition_id: str
@@ -23,7 +36,7 @@ class PagePlan:
 
 def build_pages(n_trials, condition_labels, *, seed, set_size, set_index, repetition):
     """BlockUnit custom generator: N linked, preplanned shuffled item arrays."""
-    if n_trials != set_size:
+    if n_trials != set_size or set_size not in (6, 8, 10, 12):
         raise ValueError('Each series must contain exactly set_size choice pages')
     state = int(seed) & 0xffffffff
     pages, previous = [], None
